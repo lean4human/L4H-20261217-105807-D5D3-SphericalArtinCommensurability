@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "长度二的关系给出交换，长度三给出两种三字辫关系。",
+      "clause": "groups",
+      "conclusion": "所得两个表示群正是拟等距前提中的比较对象。",
+      "definitions": "按矩阵给出的长度组成两种交替词，相乘逆元后在自由群中取商。",
+      "dependencies": "用 CoxeterSystem.alternatingWord 和 PresentedGroup 实现表示，末字约定不影响等式。",
+      "hypotheses": "对角元一及代表无穷的零没有施加交替关系。",
+      "nonvacuity": "取单个生成元时没有额外关系，得到无限循环群。",
+      "quantifiers": "两套有限秩和矩阵独立任取，秩不要求相等。",
+      "scope_and_credit": "原题署名 I. Soroko，Cumplido 与 Paris 第 1 页给出表示约定。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "秩零时两个空表示都给出平凡群，包含该边界无碍。",
+      "clause": "spherical",
+      "conclusion": "不连通矩阵也纳入结论的完整适用范围。",
+      "definitions": "球面型要求对应反射群有限，Artin 群本身允许无限。",
+      "dependencies": "Mathlib 的矩阵关联群用 Coxeter 幂关系给出。",
+      "hypotheses": "两个有限性条件同时置于拟等距蕴含之前。",
+      "nonvacuity": "秩一时反射生成元平方为一，Coxeter 群阶为二。",
+      "quantifiers": "两套矩阵各自接受 Coxeter 群有限性条件。",
+      "scope_and_credit": "Cumplido 与 Paris 的定理三讨论分量配对，未将原问限于不可约情形。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "取阈值零时只能用空词，距离为零恰好要求两点相等。",
+      "clause": "geometry",
+      "conclusion": "双向线性控制配合粗满性给出群间拟等距。",
+      "definitions": "距离阈值的双向条件精确刻画由有限字母及逆元得到的最短词长。",
+      "dependencies": "实数常数可放大取整，反向加法项可先乘原伸缩常数再统一放大。",
+      "hypotheses": "代入实际距离给出表示词，故字母集自动生成。两边乘性常数至少一。",
+      "nonvacuity": "相同表示取恒等映射，常数一和零使所有不等式成立。",
+      "quantifiers": "先选两个词距离和一个映射，再对所有点对及目标点检查条件。",
+      "scope_and_credit": "Ragosta 定理 A 处理不可约群模中心的作用，未给出本题逆向结论。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "允许指数为一，因而同构群无需取真子群。",
+      "clause": "index",
+      "conclusion": "这提供了抽象可公度所需的两边有限指数见证。",
+      "definitions": "有限指数指陪集数有限，两个指数没有相等要求。",
+      "dependencies": "Mathlib 的 Subgroup.FiniteIndex 用陪集指数的非零性刻画有限指数。",
+      "hypotheses": "两个子群必须同时满足指数条件并参与同一同构。",
+      "nonvacuity": "无限循环群的二倍和三倍子群均为有限指数且同构。",
+      "quantifiers": "在两边分别存在子群，见证随输入群对选取。",
+      "scope_and_credit": "符合原记录的可公度术语和 Cumplido 与 Paris 第 2 页的定义。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两边都是平凡群时恒等同构足以满足结论。",
+      "clause": "isomorphism",
+      "conclusion": "非空的乘法等价类型恰好表达抽象子群同构。",
+      "definitions": "乘法等价给出双射及乘法保持条件，逆映射也为群同态。",
+      "dependencies": "群结构从子群继承，MulEquiv 的双射条件排除单向嵌入。",
+      "hypotheses": "不额外要求同构延拓到两个母群之间。",
+      "nonvacuity": "相同群的全子群之间恒等映射给出非空见证。",
+      "quantifiers": "同构存在性绑定到刚选定的两个有限指数子群。",
+      "scope_and_credit": "直角群反例文献讨论更大范围。Soroko 的特例非可公度结论本身没有给出拟等距。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3c070ea113c3cb330fbca8bea662bbf6e3a7dc857d3ffba21e6db4ea56600d28",
+  "repository": "lean4human/L4H-20261217-105807-D5D3-SphericalArtinCommensurability",
+  "reviewer_operation": "site-review-RJQyBvkam6GzX1BKJ-WxUEjLb6ixEzjpuECZFbGenFg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "固定记录第一行只有一个球面型 Artin 群的拟等距与可公度性问题。两个有限秩允许不同，未要求图连通。括号说明一般直角 Artin 群中的已知反例，仅提供背景。核对了从交替词表示到有限指数子群同构的全部五项。",
+  "source_digest": "cbf1f8c8c61a27285bc5974311c88bfda57fefe4b3a5a24362c9961bec6f9b37",
+  "target_id": "proposition"
+}
