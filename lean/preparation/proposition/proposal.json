@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "two Artin groups",
+      "id": "groups",
+      "lean_fragment": "(M : CoxeterMatrix (Fin n)) (N : CoxeterMatrix (Fin m))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "of spherical type",
+      "id": "spherical",
+      "lean_fragment": "Finite M.Group → Finite N.Group",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "quasi-isometric",
+      "id": "geometry",
+      "lean_fragment": "quasiIsometric (artinGroup M) (artinGroup N)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "commensurable",
+      "id": "index",
+      "lean_fragment": "H.FiniteIndex ∧ K.FiniteIndex",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "commensurable",
+      "id": "isomorphism",
+      "lean_fragment": "Nonempty (H ≃* K)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2a557483a525bc967bf6716951c1404fbcbcae6b",
+  "reading": {
+    "en": {
+      "contribution": "A positive answer would recover a common finite-index subgroup up to isomorphism from the large-scale geometry of these groups.",
+      "credit": "I. Soroko posed this question in the Kourovka Notebook. Cumplido and Paris reduce commensurability to matching the irreducible factors. Casals-Ruiz, Kazachkov and Zakharov report counterexamples for right-angled Artin groups in general.",
+      "motivation": "Passing to a finite-index subgroup preserves the large-scale geometry. How much of this algebraic relationship can one recover from geometry alone?",
+      "statement": "If two Artin groups of spherical type are quasi-isometric, must they have isomorphic subgroups of finite index?",
+      "title": "Are quasi-isometric Artin groups of spherical type commensurable?"
+    },
+    "zh": {
+      "contribution": "若答案为是，就能从这类群的大尺度几何推出它们具有同构的有限指数子群。",
+      "credit": "I. Soroko 在《考罗夫卡笔记》中提出此问。Cumplido 和 Paris 把可公度性归结为不可约因子的配对。Casals-Ruiz、Kazachkov 和 Zakharov 记述了一般直角 Artin 群中的反例。",
+      "motivation": "取有限指数子群会保持群的大尺度几何。能否从几何反推出这样的代数联系？",
+      "statement": "若两个球面型 Artin 群拟等距，能否各取一个有限指数子群，使这两个子群同构？",
+      "title": "拟等距的球面型 Artin 群一定可公度吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-105807-D5D3-SphericalArtinCommensurability",
+  "review_scope": {
+    "boundary_cases": "The ranks may differ. Rank zero gives the trivial group. Rank one gives an infinite cyclic Artin group. No irreducibility, prescribed index or normality is assumed.",
+    "correspondence": {
+      "conclusion": "If two Artin groups of spherical type are quasi-isometric, must they have isomorphic subgroups of finite index?",
+      "correspondence": "Numbering the generators realizes every finite diagram. Testing all word-length bounds defines the minimum exactly and forces generation. The two distance inequalities and uniform density give quasi-isometry. One can round the multiplicative constant up and enlarge the additive constant to cover both inequalities and the density bound. A multiplicative equivalence witnesses an isomorphism of the two finite-index subgroups.",
+      "definitions": "An entry of zero denotes infinity. For every finite off-diagonal label the two alternating words of the specified length are equated. Swapping the two letters gives both words regardless of which letter ends the first one. The Artin presentation imposes no square relations. Finiteness is tested on the Coxeter group, where the generators are involutions.",
+      "hypotheses": "Use arbitrary finite Coxeter matrices, possibly of different ranks and with disconnected diagrams. Spherical type means that the associated Coxeter group is finite. Quasi-isometry uses word metrics from finite generating sets. Commensurability is abstract.",
+      "reviewer": "site-review-RJQyBvkam6GzX1BKJ-WxUEjLb6ixEzjpuECZFbGenFg",
+      "scope": "The question concerns spherical type. The parenthesis supplies background on why one should retain this hypothesis. The cited right-angled examples have trees of diameter four as commutation graphs. Two nonadjacent vertices give a quotient of their Coxeter group onto the infinite dihedral group by killing the other generators.",
+      "source_statement": "If two Artin groups of spherical type are quasi-isometric, must they be commensurable? (This is not true for right-angled Artin groups.)"
+    },
+    "dependencies": "Mathlib CoxeterMatrix.Group, CoxeterSystem.alternatingWord, PresentedGroup, free groups, finite sets, lists, subgroup index and multiplicative equivalences.",
+    "domains": "All pairs of finite-rank Artin groups whose associated Coxeter groups are finite, all finite generating sets, arbitrary quasi-isometries and subgroups of finite index.",
+    "nonvacuity": "The same rank-one matrix on both sides gives two copies of the integers, with identity quasi-isometry and the full groups as index-one witnesses.",
+    "preparer": "site-publication-2a557483a525bc967bf6716951c1404fbcbcae6b",
+    "reviewer": "site-review-RJQyBvkam6GzX1BKJ-WxUEjLb6ixEzjpuECZFbGenFg",
+    "source_sha256": "cbf1f8c8c61a27285bc5974311c88bfda57fefe4b3a5a24362c9961bec6f9b37",
+    "target_digest": "3ce43672fedffcfab90fa7839feeacf0c0c25b19163932a0d7cb1ebe723194a8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "I. Soroko"
+    ],
+    "locator": "Kourovka Notebook Problem 21.129, canonical problem record, line 1, statement.text, version 1",
+    "path": "README.md",
+    "prior_credit": "I. Soroko posed this question in the Kourovka Notebook. Cumplido and Paris reduce commensurability to matching the irreducible factors. Casals-Ruiz, Kazachkov and Zakharov report counterexamples for right-angled Artin groups in general.",
+    "revision": "2a557483a525bc967bf6716951c1404fbcbcae6b",
+    "sha256": "cbf1f8c8c61a27285bc5974311c88bfda57fefe4b3a5a24362c9961bec6f9b37"
+  },
+  "source_digest": "cbf1f8c8c61a27285bc5974311c88bfda57fefe4b3a5a24362c9961bec6f9b37",
+  "sources": {
+    "README.md": {
+      "sha256": "cbf1f8c8c61a27285bc5974311c88bfda57fefe4b3a5a24362c9961bec6f9b37"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.Coxeter.Basic\nimport Mathlib.GroupTheory.Index\nimport Mathlib.GroupTheory.PresentedGroup\n\ndef artinWord {n : ℕ} (M : CoxeterMatrix (Fin n)) (i j : Fin n) : FreeGroup (Fin n) :=\n  ((CoxeterSystem.alternatingWord i j (M i j)).map FreeGroup.of).prod\n\nabbrev artinGroup {n : ℕ} (M : CoxeterMatrix (Fin n)) :=\n  PresentedGroup {r : FreeGroup (Fin n) | ∃ i j : Fin n, 2 ≤ M i j ∧\n    r = artinWord M i j * (artinWord M j i)⁻¹}\n\ndef wordMetricFor (K : Type) [Group K] (d : K → K → ℕ) : Prop :=\n  ∃ S : Set K, S.Finite ∧\n    ∀ x y : K, ∀ n : ℕ, d x y ≤ n ↔\n      ∃ w : List K, w.length ≤ n ∧ w.prod = x⁻¹ * y ∧\n        ∀ z ∈ w, z ∈ S ∨ z⁻¹ ∈ S\n\ndef quasiIsometric (K L : Type) [Group K] [Group L] : Prop :=\n  ∃ (d : K → K → ℕ) (e : L → L → ℕ),\n    wordMetricFor K d ∧ wordMetricFor L e ∧\n    ∃ (f : K → L) (A B : ℕ), 1 ≤ A ∧\n      (∀ x y : K, e (f x) (f y) ≤ A * d x y + B ∧\n        d x y ≤ A * e (f x) (f y) + B) ∧\n      ∀ z : L, ∃ x : K, e (f x) z ≤ B\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n m : ℕ) (M : CoxeterMatrix (Fin n)) (N : CoxeterMatrix (Fin m)),\n    Finite M.Group → Finite N.Group →\n    quasiIsometric (artinGroup M) (artinGroup N) →\n    ∃ (H : Subgroup (artinGroup M)) (K : Subgroup (artinGroup N)),\n      H.FiniteIndex ∧ K.FiniteIndex ∧ Nonempty (H ≃* K)",
+    "state": "preparing",
+    "target_digest": "3ce43672fedffcfab90fa7839feeacf0c0c25b19163932a0d7cb1ebe723194a8"
+  },
+  "target_id": "proposition"
+}
