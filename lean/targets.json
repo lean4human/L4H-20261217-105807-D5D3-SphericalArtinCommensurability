@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-105807-D5D3-SphericalArtinCommensurability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3ce43672fedffcfab90fa7839feeacf0c0c25b19163932a0d7cb1ebe723194a8",
+      "source": {
+        "revision": "2a557483a525bc967bf6716951c1404fbcbcae6b",
+        "path": "README.md",
+        "sha256": "cbf1f8c8c61a27285bc5974311c88bfda57fefe4b3a5a24362c9961bec6f9b37",
+        "authors": [
+          "I. Soroko"
+        ],
+        "locator": "Kourovka Notebook Problem 21.129, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "I. Soroko posed this question in the Kourovka Notebook. Cumplido and Paris reduce commensurability to matching the irreducible factors. Casals-Ruiz, Kazachkov and Zakharov report counterexamples for right-angled Artin groups in general."
+      },
+      "reading": {
+        "en": {
+          "statement": "If two Artin groups of spherical type are quasi-isometric, must they have isomorphic subgroups of finite index?",
+          "title": "Are quasi-isometric Artin groups of spherical type commensurable?",
+          "value": "A positive answer would recover a common finite-index subgroup up to isomorphism from the large-scale geometry of these groups."
+        },
+        "zh": {
+          "statement": "若两个球面型 Artin 群拟等距，能否各取一个有限指数子群，使这两个子群同构？",
+          "title": "拟等距的球面型 Artin 群一定可公度吗？",
+          "value": "若答案为是，就能从这类群的大尺度几何推出它们具有同构的有限指数子群。"
+        }
+      }
+    }
+  }
 }
